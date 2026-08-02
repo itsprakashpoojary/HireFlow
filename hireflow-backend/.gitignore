@@ -1,0 +1,14 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+*.log
+.env
+*.class
+.DS_Store
+application-local.properties
+src/main/resources/application-local.properties
+scripts/set-env.ps1

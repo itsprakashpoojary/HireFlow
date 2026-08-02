@@ -1,0 +1,26 @@
+# =============================================================================
+# HireFlow — EXAMPLE local environment script (safe to commit)
+# =============================================================================
+# Copy this file to set-env.ps1 (gitignored), then paste real secrets there:
+#
+#   Copy-Item .\scripts\set-env.ps1.example .\scripts\set-env.ps1
+#
+# Load into the current session, then start the backend:
+#
+#   . .\scripts\set-env.ps1
+#   mvn -DskipTests spring-boot:run
+# =============================================================================
+
+$env:DB_HOST = "YOUR_MYSQL_HOST"
+$env:DB_PORT = "3306"
+$env:DB_NAME = "hireflow"
+$env:DB_USER = "YOUR_MYSQL_USER"
+$env:DB_PASSWORD = "PASTE_MYSQL_PASSWORD_HERE"
+
+$env:AWS_REGION = "us-east-1"
+$env:AWS_S3_BUCKET = "YOUR_S3_BUCKET_NAME"
+$env:AWS_ACCESS_KEY_ID = "PASTE_ACCESS_KEY_ID_HERE"
+$env:AWS_SECRET_ACCESS_KEY = "PASTE_SECRET_ACCESS_KEY_HERE"
+
+Write-Host "Template values loaded for this session."
+Write-Host "Edit scripts\set-env.ps1 with real secrets (that file is gitignored)."

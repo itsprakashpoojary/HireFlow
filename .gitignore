@@ -1,0 +1,49 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.swp
+*.log
+
+# Secrets — never commit
+.env
+.env.*
+**/.env
+**/.env.local
+**/.env.*.local
+**/scripts/set-env.ps1
+**/application-local.properties
+**/src/main/resources/application-local.properties
+**/credentials.json
+**/serviceAccount*.json
+**/*secret*
+**/*credentials*
+!.gitignore
+!**/set-env.ps1.example
+
+# AWS / cloud local credential files
+.aws/
+**/aws-credentials
+**/*.pem
+**/*.p12
+**/*.jks
+
+# Backend (Maven)
+hireflow-backend/target/
+
+# Frontend (Flutter)
+hireflow-frontend/.dart_tool/
+hireflow-frontend/.flutter-plugins-dependencies
+hireflow-frontend/.pub-cache/
+hireflow-frontend/.pub/
+hireflow-frontend/build/
+hireflow-frontend/coverage/
+hireflow-frontend/**/doc/api/
+hireflow-frontend/**/ios/Flutter/.last_build_id
+hireflow-frontend/android/app/debug/
+hireflow-frontend/android/app/profile/
+hireflow-frontend/android/app/release/
+hireflow-frontend/app.*.symbols
+hireflow-frontend/app.*.map.json
